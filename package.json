@@ -15,7 +15,7 @@
     "discord:sync": "node bin/discord-sync.js"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^7.0.0",
     "prettier": "^3.9.9"
   }
